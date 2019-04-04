@@ -25,6 +25,25 @@ Dataset consists of 421 channel object, that have following signature
 }
 ```
 
+### ChannelSnippetObject
+```
+{
+    title:string,
+    description: string,
+    publishedAt: date
+}
+```
+
+
+### ChannelStatisticsObject
+```
+{
+    viewCount: number,
+    subscriberCount: number,
+    videoCount: number
+}
+```
+
 ### MediaObject
 ```
 {
