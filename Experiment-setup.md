@@ -61,4 +61,5 @@ transformation_options = {
 }
 ```
 
-# Batch execution
+# Single vs batch execution
+To actually run experiments you will need to execute either `single_experiment.py` or `batch_execution.py`.  
